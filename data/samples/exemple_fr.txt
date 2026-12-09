@@ -1,0 +1,7 @@
+En 1948, Claude Shannon publia un article fondateur qui allait transformer notre manière de comprendre l'information et le langage. Son idée centrale était d'une simplicité remarquable : plus un message est prévisible, moins il contient d'information nouvelle, et moins il faut de bits pour le transmettre sans aucune perte.
+
+Prenons un exemple concret en français. Lorsqu'un lecteur ou un modèle de langage lit le début d'une phrase comme « Il faisait beau et les oiseaux chantaient dans les », le mot suivant n'est pas totalement libre. Certains mots, comme « arbres » ou « branches », apparaissent avec une probabilité très élevée, tandis que d'autres, comme « grille-pain » ou « théorème », sont presque impossibles dans ce contexte précis.
+
+Les algorithmes de compression traditionnels, tels que gzip ou lzma, travaillent essentiellement en repérant des suites de caractères qui se répètent à l'identique dans le texte. Ils excellent sur des fichiers structurés ou très répétitifs, mais ils ignorent la grammaire, le sens et les régularités statistiques profondes d'une langue naturelle.
+
+Un modèle de langage autorégressif, au contraire, estime pas à pas la distribution de probabilité du prochain token en tenant compte de tout le contexte précédent. Couplé à un codeur arithmétique, chaque token très attendu ne coûte qu'une fraction de bit, alors qu'un mot surprenant en consomme davantage. À la décompression, le même modèle rejoue exactement les mêmes prédictions pour reconstruire le texte original à l'identique.

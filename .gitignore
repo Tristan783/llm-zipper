@@ -1,0 +1,42 @@
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Caches et builds Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Outils de test et lint
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Archives et caches locaux de modèles
+*.lzip
+*.huff
+.cache/
+/models/
+hf_cache/
+
+# Plan de développement local (non envoyé sur GitHub)
+/PLAN.md
+
+# Données locales / livres privés (seul data/samples/exemple_fr.txt est versionné)
+data/*
+!data/samples/
+data/samples/*
+!data/samples/exemple_fr.txt
+
+# Système / éditeur
+.DS_Store
+Thumbs.db

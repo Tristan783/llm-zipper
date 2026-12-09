@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-zipper"
+version = "0.1.0"
+description = "Compression de texte sans perte par modèles de langage (LLM) et codage arithmétique"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+hf = [
+    "torch>=2.2",
+    "transformers>=4.45",
+    "numpy>=1.26",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+llm-zipper = "llm_zipper.cli:main"
+huffman-zipper = "llm_zipper.huffman_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
